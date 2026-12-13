@@ -1,0 +1,16 @@
+{
+	"schemaVersion": 1,
+	"id": "dupe",
+	"version": "${version}",
+	"name": "Dupe",
+	"description": "/dupe копирует предмет в руке",
+	"license": "CC0-1.0",
+	"environment": "*",
+	"entrypoints": { "main": ["com.example.dupe.DupeMod"] },
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "1.21.11",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
